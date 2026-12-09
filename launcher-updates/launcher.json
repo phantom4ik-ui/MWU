@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.5",
-  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/launcher-1.1.5/MultiWorldsLauncher.exe",
-  "sha256": "3d3e50d6c4a0f10ba5b0cb84d289e1558de8630c7f24dfdb2ea32ad18b0c73b2",
-  "size": 173768206,
-  "notes": "Automatically restore missing Gson for Fabric startup"
+  "version": "1.1.6",
+  "downloadUrl": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/launcher-1.1.6/MultiWorldsLauncher.exe",
+  "sha256": "a22725b272c6262a26959480d3bafd5d7c8dcdf83ac519a339b741e602437041",
+  "size": 82891642,
+  "notes": "Сборник модов и шейдеров (Sodium, FerriteCore, Iris, Complementary, Lithium, PulseNet, Presence Footsteps, Flashback, Punchy), MultiWorlds Guard и автообновление при нажатии В БОЙ"
 }
