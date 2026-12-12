@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "aero-1.0.0",
+  "minecraftVersion": "1.21.1",
+  "neoForgeVersion": "21.1.268",
+  "neoForgeInstallerUrl": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/hiland-1.0.0/neoforge-21.1.268-installer.jar",
+  "neoForgeInstallerSha256": "6e9da1f350ab34b303ebdec2d446389bd176632d84b61f7ba52eb5a80086c8ff",
+  "parts": [
+    {
+      "fileName": "part1.zip",
+      "url": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/hiland-1.0.0/part1.zip",
+      "sha256": "fea121332338b3ef67c716a177eaf90064a573e323f792ce84cac1cdde44a1a3",
+      "size": 47187361
+    },
+    {
+      "fileName": "part2.zip",
+      "url": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/hiland-1.0.0/part2.zip",
+      "sha256": "b2ad0b554a3039c791ac954bde1df1b98466e19924055926d243ea76e3a2bbcd",
+      "size": 47187142
+    },
+    {
+      "fileName": "part3.zip",
+      "url": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/hiland-1.0.0/part3.zip",
+      "sha256": "0c5866e0c01d5d4ad37efe7ef5ded2623b2f22ac0ad60eb50e472bdf7660221e",
+      "size": 47187057
+    },
+    {
+      "fileName": "part4.zip",
+      "url": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/hiland-1.0.0/part4.zip",
+      "sha256": "ccbf05512c496449a715554f44662261d65c70920689a9de4ecb816d3e69240f",
+      "size": 47187914
+    },
+    {
+      "fileName": "part5.zip",
+      "url": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/hiland-1.0.0/part5.zip",
+      "sha256": "cf837ce0c7bf5945b3bbf99f0502458798726714ec1920875e2f2c7fffc61921",
+      "size": 47191393
+    },
+    {
+      "fileName": "part6.zip",
+      "url": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/hiland-1.0.0/part6.zip",
+      "sha256": "df7ddf80b7f4db5e696d3cc17150c9a230b3773d215b8a62fb593fd9fce919a2",
+      "size": 5939318
+    }
+  ]
+}
