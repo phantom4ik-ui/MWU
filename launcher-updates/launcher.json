@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.2.0",
-  "downloadUrl": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/launcher-1.2.0/MultiWorldsLauncher.exe",
-  "sha256": "7bbc9b0a13a7746452fb593b8f4303ea1b469308c21e3de784f93a8acc8f557a",
-  "size": 82942330,
-  "notes": "Добавлен второй режим Mw HiLand (Create Aeronautics, 1.21.1 NeoForge), переключатель профилей в меню модов и исправлено сохранение никнейма"
+  "version": "1.3.0",
+  "downloadUrl": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/launcher-1.3.0/MultiWorldsLauncher.exe",
+  "sha256": "5b375ee62366cd55c662df71177c1f23154d724b32b0e37bb902c1a818836300",
+  "size": 83244410,
+  "notes": "Обновление лаунчера v1.3.0: удалённый каталог модов с иконками и категорией Утилиты, тёмные диалоги, очистка файлов, ускорение интерфейса и замена Mw HiLand на режим FRESH (в разработке)"
 }
