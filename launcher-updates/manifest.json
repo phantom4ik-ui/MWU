@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "profiles": {
     "uprise": {
-      "version": "1.13.0",
-      "packageUrl": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/1.13.0/uprise-1.13.0.zip",
-      "sha256": "77cff7a83fe99a5d00a0d0e19a0ad815cb7075154f90a842a868e55f54477dfe",
-      "size": 44490559
+      "version": "1.14.0",
+      "packageUrl": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/1.14.0/uprise-1.14.0.zip",
+      "sha256": "89391584b592b1052b9c8d3dde534dc219bc62dafac24a8313ea3e13d0b49714",
+      "size": 44597647
     },
     "modded": {
-      "version": "1.13.0",
-      "packageUrl": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/1.13.0/modded-1.13.0.zip",
-      "sha256": "77cff7a83fe99a5d00a0d0e19a0ad815cb7075154f90a842a868e55f54477dfe",
-      "size": 44490559
+      "version": "1.14.0",
+      "packageUrl": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/1.14.0/modded-1.14.0.zip",
+      "sha256": "89391584b592b1052b9c8d3dde534dc219bc62dafac24a8313ea3e13d0b49714",
+      "size": 44597647
     }
   }
 }

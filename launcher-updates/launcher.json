@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.2",
-  "downloadUrl": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/launcher-1.3.2/MultiWorldsLauncher.exe",
-  "sha256": "64f07d9fb9f50d7279b6b425910d395dff6f2bc6fe4e111d715823ff50dbe9ba",
-  "size": 83244410,
-  "notes": "Хотфикс v1.3.2: убрана перезапись официальных Polymer.zip и модов из локальной папки разработчика D:\\server"
+  "version": "1.3.3",
+  "downloadUrl": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/launcher-1.3.3/MultiWorldsLauncher.exe",
+  "sha256": "e64f2691fa72d58a41514fdd1e052fe915cbefd121739e92316dfad81bb1c0c9",
+  "size": 83244922,
+  "notes": "Обновление v1.3.3: поддержка зимнего обновления Uprise 1.14.0 (новые 3D-модели и текстуры Polymer.zip + mwu-mod-1.2.1)"
 }
