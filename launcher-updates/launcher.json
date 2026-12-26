@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.5",
-  "downloadUrl": "https://raw.githubusercontent.com/phantom4ik-ui/MWU/main/launcher-updates/launcher-1.3.5/MultiWorldsLauncher.exe",
-  "sha256": "841d1a15432579751a85dcb619795d9d0bc8f1df4e9bfa42faae93916890efca",
-  "size": 83291002,
-  "notes": "Обновление v1.3.5: новый режим MultiWorlds FRESH (Ванила+) + SOON, обновлённый сборник модов и ресурспаков"
+  "version": "1.3.6",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-launcher/releases/download/v1.3.6/MultiWorldsLauncher.exe",
+  "sha256": "bc21411076c70564e832cc1bdd4d6b39ba94466deaf2a04f49f1419f64410967",
+  "size": 148839541,
+  "notes": "Обновление v1.3.6: единый сервер MultiWorlds FRESH (26.3 Fabric), 47 вшитых базовых модов и 3 ресурспака, 101 реальная карточка модов с иконками, строгая защита от сторонних модов."
 }
