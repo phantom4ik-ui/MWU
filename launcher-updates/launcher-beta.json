@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.17",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.17/MultiWorldsLauncher.exe",
-  "sha256": "6e79b32f2152209aa52557aca8e4734ad662d48956e73ad0b28df93443d7f37f",
-  "size": 148885111,
-  "notes": "Обновление v1.3.17 (Beta): Волна 4 — полная реализация mwf-progression (все 24 перка, нечётные уровни, /path architect, /path palette, soul_pocket при смерти, pve_6_b/pve_8_a/mer_8_b)."
+  "version": "1.3.18",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.18/MultiWorldsLauncher.exe",
+  "sha256": "e568b8838d7439373174cf7fae096e7c6e335b4fade8ae08a62c926461a5f2ad",
+  "size": 148892279,
+  "notes": "Обновление v1.3.18 (Beta): Волна 6 — финализация mwf-cooking, mwf-social (быстрая передача, заметки, Круг доверия, остывание, казна в ПАА), скролл в RecipeBookScreen."
 }
