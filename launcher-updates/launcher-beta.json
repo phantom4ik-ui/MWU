@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "version": "1.3.9",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.9/MultiWorldsLauncher.exe",
+  "sha256": "2bda6f85adc9938c70dabc7f95eb72ce4b369c804c127720546d80e29bf59bc8",
+  "size": 148836469,
+  "notes": "Обновление v1.3.9: граница Швов MWF на карте Diorama вместо ванильной, переключатель канала обновлений (Релиз / Бета по паролю) в Настройках, обновлённые хэши модов."
+}
