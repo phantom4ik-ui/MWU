@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.21",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.21/MultiWorldsLauncher.exe",
-  "sha256": "6d2fae9cec07ec95dce5f380fceb4bc9543c6126622b4ea3256ef4aa1374a10d",
-  "size": 148907127,
-  "notes": "Обновление v1.3.21 (Beta): Входящие уведомления в ПАА (история 30 тостов, «Прочитать всё»), мини-статус в левом верхнем углу (опциональный баланс АР, напоминания о путях/перках/дарах души, бейдж ПАА)."
+  "version": "1.3.22",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.22/MultiWorldsLauncher.exe",
+  "sha256": "1c0853544cac8213bfbc1eb042407f1fae870d8ddd5b0f0cb81a201300112e1f",
+  "size": 148889719,
+  "notes": "Обновление v1.3.22: новая тёмно-графитовая тема с акцентами MW FRESH, горный фон, вкладка «Шейдеры» и встроенный Iris Shaders, автоматическая установка в %LocalAppData%\\MultiWorldsLauncher, а также фикс недостающих библиотек для JEI, Particular Reforged, Inventory Particles, ClickThrough+ и Health Bars (плюс все изменения v1.3.14–v1.3.21)."
 }
