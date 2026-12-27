@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.0",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.0/MultiWorldsLauncher.exe",
-  "sha256": "2399da9ae649abbefea1c82519da367615e6da7b77ca49ee54dc8d4c80940ba9",
-  "size": 148913269,
-  "notes": "MultiWorlds Launcher v1.4.0: фикс автоматической загрузки ресурсов Minecraft (языки, звуки, фон главного меню), дельта-обновление базовых модов через fresh-base-manifest.json, новая графитовая тема MW FRESH, встроенный Iris Shaders, вкладка «Шейдеры», самоустановка и фикс 5 модов каталога."
+  "version": "1.4.1",
+  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.1/MultiWorldsLauncher.exe",
+  "sha256": "19928b04c3e61fe8af564ba8ae8925c94d3c2b07f91e071d53657217b8b4211b",
+  "size": 148912506,
+  "notes": "Хотфикс v1.4.1: исправлено зависание кнопки «ЗАПУЩЕНО» после закрытия Minecraft — лаунчер сразу возвращает кнопку «ИГРАТЬ» и разворачивается."
 }
