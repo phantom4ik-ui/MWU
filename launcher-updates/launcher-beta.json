@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.18",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.18/MultiWorldsLauncher.exe",
-  "sha256": "e568b8838d7439373174cf7fae096e7c6e335b4fade8ae08a62c926461a5f2ad",
-  "size": 148892279,
-  "notes": "Обновление v1.3.18 (Beta): Волна 6 — финализация mwf-cooking, mwf-social (быстрая передача, заметки, Круг доверия, остывание, казна в ПАА), скролл в RecipeBookScreen."
+  "version": "1.3.19",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.19/MultiWorldsLauncher.exe",
+  "sha256": "5e9ac3774054337f44606d0890b02adc5e7d90522efbf52a66f1ae75f422f5a0",
+  "size": 148893815,
+  "notes": "Обновление v1.3.19 (Beta): Молот Шута, Инструмент Архитектора и Жезл мастера палитры в креативе; личная заметка прямо в карточке знакомого в ПАА."
 }
