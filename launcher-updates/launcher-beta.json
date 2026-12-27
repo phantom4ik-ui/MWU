@@ -1,8 +1,8 @@
 {
-  "schemaVersion": 1,
-  "version": "1.4.1",
-  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.1/MultiWorldsLauncher.exe",
-  "sha256": "19928b04c3e61fe8af564ba8ae8925c94d3c2b07f91e071d53657217b8b4211b",
-  "size": 148912506,
-  "notes": "Хотфикс v1.4.1: исправлено зависание кнопки «ЗАПУЩЕНО» после закрытия Minecraft — лаунчер сразу возвращает кнопку «ИГРАТЬ» и разворачивается."
+    "schemaVersion":  1,
+    "version":  "1.4.2",
+    "downloadUrl":  "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.2/MultiWorldsLauncher.exe",
+    "sha256":  "83e0e477ae41a4deabb77724a831c2566ae559266e5103466dd3d373d9b883a9",
+    "size":  148821621,
+    "notes":  "MultiWorlds Launcher v1.4.2: новости переведены на GitHub (без блокировки AntiDDOS), включён хотфикс v1.4.1 (исправлено зависание кнопки «ЗАПУЩЕНО» после закрытия Minecraft) и обновлён whitelist базовых модов."
 }
