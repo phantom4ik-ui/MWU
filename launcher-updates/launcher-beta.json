@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.6",
-  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.6/MultiWorldsLauncher.exe",
-  "sha256": "6823fc4f4f37f1e3b59a40d3935c9b2a81b1f1dc6da2d8e7bed8cb48dfb261dd",
-  "size": 158857333,
-  "notes": "MultiWorlds Launcher v1.4.6 (Beta): отдельный канал тестовых модов (Stereo Acoustics в Beta, чистый Релиз при переключении), cache-buster при загрузке манифеста, -Dmwu.discordRpc=false и фиксы ExtraJvmArgs/DiscordRpcService."
+  "version": "1.4.7",
+  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.7/MultiWorldsLauncher.exe",
+  "sha256": "891b11122c0e163680e7114d977ab48f87d52fdbd74acb39e48766ffec2d5291",
+  "size": 158927738,
+  "notes": "MultiWorlds Launcher v1.4.7: новая вкладка «Схематики» с 3D-просмотром построек (.litematic, .schem, .schematic) с настоящими текстурами и формами блоков Minecraft 26.3, списком материалов, Drag & Drop импортом, а также кнопка «Папка игры» в настройках."
 }

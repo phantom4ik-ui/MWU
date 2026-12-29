@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.5",
-  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.5/MultiWorldsLauncher.exe",
-  "sha256": "72b822c03c60d8b81287236b5cfd824341aab921c186f3e3ef91fb42ab5082a0",
-  "size": 158856821,
-  "notes": "MultiWorlds Launcher v1.4.5: Discord Rich Presence (с кнопкой в настройках и передачей статуса в игру), счётчик наигранного времени, поле дополнительных аргументов JVM, опциональные моды World Alive и Cosy Critters, а также вшитые 59 базовых модов (включая Terralith/Clifftree переводы в карте и RPC, хитбоксы/чанки F3+B/F3+G без координат, сохранение зума карты и скрытие меток ближе 15 м, переключатель уведомлений ПАА, строку следующего % копилки, фиксы дистиллятора)."
+  "version": "1.4.7",
+  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.7/MultiWorldsLauncher.exe",
+  "sha256": "891b11122c0e163680e7114d977ab48f87d52fdbd74acb39e48766ffec2d5291",
+  "size": 158927738,
+  "notes": "MultiWorlds Launcher v1.4.7: новая вкладка «Схематики» с 3D-просмотром построек (.litematic, .schem, .schematic) с настоящими текстурами и формами блоков Minecraft 26.3, списком материалов, Drag & Drop импортом, а также кнопка «Папка игры» в настройках."
 }
