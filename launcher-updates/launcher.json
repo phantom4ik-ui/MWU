@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.7",
-  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.7/MultiWorldsLauncher.exe",
-  "sha256": "891b11122c0e163680e7114d977ab48f87d52fdbd74acb39e48766ffec2d5291",
-  "size": 158927738,
-  "notes": "MultiWorlds Launcher v1.4.7: новая вкладка «Схематики» с 3D-просмотром построек (.litematic, .schem, .schematic) с настоящими текстурами и формами блоков Minecraft 26.3, списком материалов, Drag & Drop импортом, а также кнопка «Папка игры» в настройках."
+  "version": "1.4.8",
+  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.8/MultiWorldsLauncher.exe",
+  "sha256": "587b41f95d9dab580bf97384e03cf4de31e5458a25c680231f8f5d2ffc08dca8",
+  "size": 249392654,
+  "notes": "MultiWorlds Launcher v1.4.8: включает всё из v1.4.7 (вкладка «Схематики» 3D и «Папка игры»), фикс конфликта GC-флагов в ExtraJvmArgs, опциональные моды Chest Tracker (Port) и Chat Patches, поддержку удалённого каталога модов для FRESH (mods-catalog.json -> fresh) и поддержку beta-канала базовых модов."
 }
