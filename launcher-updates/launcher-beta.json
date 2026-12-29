@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.5",
-  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.5/MultiWorldsLauncher.exe",
-  "sha256": "72b822c03c60d8b81287236b5cfd824341aab921c186f3e3ef91fb42ab5082a0",
-  "size": 158856821,
-  "notes": "MultiWorlds Launcher v1.4.5: Discord Rich Presence (с кнопкой в настройках и передачей статуса в игру), счётчик наигранного времени, поле дополнительных аргументов JVM, опциональные моды World Alive и Cosy Critters, а также вшитые 59 базовых модов (включая Terralith/Clifftree переводы в карте и RPC, хитбоксы/чанки F3+B/F3+G без координат, сохранение зума карты и скрытие меток ближе 15 м, переключатель уведомлений ПАА, строку следующего % копилки, фиксы дистиллятора)."
+  "version": "1.4.6",
+  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.6/MultiWorldsLauncher.exe",
+  "sha256": "6823fc4f4f37f1e3b59a40d3935c9b2a81b1f1dc6da2d8e7bed8cb48dfb261dd",
+  "size": 158857333,
+  "notes": "MultiWorlds Launcher v1.4.6 (Beta): отдельный канал тестовых модов (Stereo Acoustics в Beta, чистый Релиз при переключении), cache-buster при загрузке манифеста, -Dmwu.discordRpc=false и фиксы ExtraJvmArgs/DiscordRpcService."
 }
