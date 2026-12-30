@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.3",
-  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v2.0.3/MultiWorldsLauncher.exe",
-  "sha256": "353637d6d7c32b4f145cd882c1586a55be243b14d0dca8c145349074d12e899f",
-  "size": 10603520,
-  "notes": "Вкладка Эмоции SPEMOTES (27 паков с обложками и автоопределением скачанных файлов), знак β рядом с MW FRESH, поддержка второго тестового клиента (--alt)."
+  "version": "2.0.4",
+  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v2.0.4/MultiWorldsLauncher.exe",
+  "sha256": "ca160ed911d2871dbe04ed19ca367aac483591b44252e4229c319b83e45d7979",
+  "size": 10609152,
+  "notes": "Автоматическое включение ресурспаков Continuity (connected glass) по умолчанию при запуске игры."
 }
