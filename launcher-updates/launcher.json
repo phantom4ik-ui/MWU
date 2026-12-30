@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.2",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v2.0.2/MultiWorldsLauncher.exe",
-  "sha256": "7593a7efcca32eee2f8ae42caa17e1c73521f65027e949ed1449f42938505051",
-  "size": 9960448,
-  "notes": "Фикс v2.0.2: исправлена константа CURRENT_VERSION в updater.rs (убран вечный запрос «Обновить до v2.0.1» на v2.0.1). Сохранены все фиксы v2.0.1 (подтяжка удалённого mods-catalog.json для Jade)."
+  "version": "2.0.3",
+  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v2.0.3/MultiWorldsLauncher.exe",
+  "sha256": "353637d6d7c32b4f145cd882c1586a55be243b14d0dca8c145349074d12e899f",
+  "size": 10603520,
+  "notes": "Вкладка Эмоции SPEMOTES (27 паков с обложками и автоопределением скачанных файлов), знак β рядом с MW FRESH, поддержка второго тестового клиента (--alt)."
 }
