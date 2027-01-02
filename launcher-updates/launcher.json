@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.4",
-  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v2.0.4/MultiWorldsLauncher.exe",
-  "sha256": "ca160ed911d2871dbe04ed19ca367aac483591b44252e4229c319b83e45d7979",
-  "size": 10609152,
-  "notes": "Автоматическое включение ресурспаков Continuity (connected glass) по умолчанию при запуске игры."
+  "version": "2.0.5",
+  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v2.0.5/MultiWorldsLauncher.exe",
+  "sha256": "3121caa42e385bad671661d2d730e82852ab0fb684229fc929daa9dfa0579e6a",
+  "size": 10610176,
+  "notes": "Убрано мелькание консольных окон при скачивании модов и открытии ссылок. Исправлены ложные срабатывания статуса «Сервер оффлайн» (увеличены таймауты, добавлен авто-повтор пинга)."
 }
